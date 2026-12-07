@@ -4,7 +4,7 @@
 
 ## 下载与启动
 
-**[下载 Beta 5 完整中文分发包](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases/download/v0.1.0-beta.5/MHRS-Save-Editor-v0.1.0-beta.5-win64-zh-CN.zip)** · [更新说明](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases/tag/v0.1.0-beta.5) · [历史版本](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases)
+**[下载 Beta 6 完整中文分发包](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases/download/v0.1.0-beta.6/MHRS-Save-Editor-v0.1.0-beta.6-win64-zh-CN.zip)** · [更新说明](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases/tag/v0.1.0-beta.6) · [历史版本](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases)
 
 1. 完整解压 ZIP，保留 `MHRSSaveEditor.exe` 同级的 `_internal` 文件夹。
 2. 双击 `MHRSSaveEditor.exe`，无需安装 Python，中文资料已内置。
@@ -21,6 +21,10 @@
 - **任务与解锁**：编辑 NPC 委托支线；普通任务与阶段解锁沿用同一角色前后存档的样本标定机制。
 - **随从**：编辑已雇用艾露猫和牙猎犬的名字、等级、技能和额外记忆格。艾露猫可调整支援类型、行动与攻击目标，牙猎犬可调整战斗站位。
 - **保存与恢复**：保存、另存为、自动备份及完整备份恢复。
+
+## Beta 6 修复
+
+修复同一份存档内各文件的 Citrus 加密参数不同时会出现的切槽失败。怪异炼化提示会显示目标装备的位置，以及锁定、穿戴、装备组合编号或公会名片引用。验证范围和截图见 [Beta 6 发布说明](https://github.com/KirjioMakoto/mhrs-save-editor-cn/releases/tag/v0.1.0-beta.6)。
 
 ## Beta 5 验证范围
 
